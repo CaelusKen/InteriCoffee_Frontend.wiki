@@ -2,7 +2,7 @@
 
 _**Purpose**_: _This page introduces each main feature of the Interi Coffee application, explaining its function, purpose, and how users can benefit from it._
 
-**## 1. Interior Design Editor**
+## 1. Interior Design Editor
 _Description_: The Editor allows users to create and visualize custom interior designs for coffee shops. Users can arrange furniture, decorations, and color schemes to simulate their ideal coffee shop layout.
 _How to Use_:
 Access the editor from the main dashboard.
